@@ -3,7 +3,6 @@
 
 # Especificação  de Requisitos de Software</p>
 
-***
 
 ![Banner Fox](https://github.com/DionatanLM/FoxDelivery/blob/main/bannerFox.jpg)
 
@@ -11,3 +10,4 @@
 
 
 2022 - Faculdade Cesusc
+***
