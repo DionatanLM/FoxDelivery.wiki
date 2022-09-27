@@ -7,6 +7,8 @@
 
 ## Projeto: Fox Delivery
 
+![Banner Fox](https://github.com/DionatanLM/FoxDelivery/blob/main/bannerFox.jpg)
+
 **Equipe: Diônatan de Lima Moreira e Gabriel Ramos**
 
 
