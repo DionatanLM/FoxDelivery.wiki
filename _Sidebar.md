@@ -13,3 +13,4 @@
 * [5.1 Projeto Conceitual](https://github.com/DionatanLM/FoxDelivery/wiki/5.-Detalhamento-da-persist%C3%AAncia-de-dados#51-projeto-conceitual)
 * [6. Especificação de Requisitos](https://github.com/DionatanLM/FoxDelivery/wiki/6.-Especifica%C3%A7%C3%A3o-de-Requisitos)
 * [7. Diagrama de Caso de Uso](https://github.com/DionatanLM/FoxDelivery/wiki/7.-Diagrama-de-Caso-de-Uso)
+* [8. Diagrama de Classe](https://github.com/DionatanLM/FoxDelivery/wiki/8.-Diagrama-de-Classe)
