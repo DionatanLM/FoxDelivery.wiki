@@ -4,7 +4,7 @@
 # Especificação  de Requisitos de Software</p>
 
 
-![Banner Fox](https://github.com/DionatanLM/FoxDelivery/blob/main/bannerFox.jpg)
+![Banner Fox](https://github.com/DionatanLM/FoxDelivery/blob/main/src/bannerFox.jpg)
 
 **Equipe: Diônatan de Lima Moreira e Gabriel Ramos**
 
