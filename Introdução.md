@@ -43,4 +43,5 @@ Esta seção descreve as diversas fases, tarefas e atividades que compreendem o 
 
 A estrutura escolhida para desenvolvimento do projeto foi a SCRUM SPRINT junto com KANBAN onde organizamos as tarefas por iterações onde contem uma data de inicio e fim. Temos como organização o Status onde temos como selecionar entre, Feito, Emperrado, Em andamento, Aguardando Revisão e Esperando Implatação. Definimos a ordem das tarefas por nivel de prioridade como baixa, média e alta.
 
+![Scrum](https://github.com/DionatanLM/FoxDelivery/blob/main/src/scrum.PNG)
 
