@@ -14,3 +14,4 @@ Também iremos fornecer um aplicativo para os entregadores poderem trabalhar e p
 
 ## Business Model Canvas
 
+![Canvas](https://github.com/DionatanLM/FoxDelivery/blob/main/src/canvasFoxDelivery.png)
