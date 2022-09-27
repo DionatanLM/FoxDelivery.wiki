@@ -6,6 +6,7 @@
 
 **Equipe: Diônatan de Lima Moreira e Gabriel Ramos**
 
-
 2022 - Faculdade Cesusc
+
+[LICENSE](https://github.com/DionatanLM/FoxDelivery/blob/main/LICENSE.md)
 ***
